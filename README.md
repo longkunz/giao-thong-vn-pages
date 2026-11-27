@@ -1,32 +1,37 @@
-# Giao Thong VN Live - Trang Công Khai Tài Liệu Pháp Lý & Điều Khoản
+# Giao Thông VN Live — Tài liệu pháp lý và hỗ trợ
 
-Kho lưu trữ công khai chứa tài liệu điều khoản sử dụng, chính sách quyền riêng tư và tài liệu hỗ trợ người dùng của ứng dụng **Giao Thông VN Live**, được xuất bản tự động qua GitHub Pages.
+Tài liệu công khai chỉ dành cho **Giao Thông VN Live**, do **PuniSoft** cung cấp và vận hành.
 
-## 1. Địa chỉ truy cập chính thức (GitHub Pages)
+Email hỗ trợ, quyền riêng tư và yêu cầu xóa tài khoản: **support@punisoft.com**.
 
-- **Trang chủ / Điều khoản dịch vụ:** [https://longkunz.github.io/giao-thong-vn-pages/](https://longkunz.github.io/giao-thong-vn-pages/)
-- **Đường dẫn trực tiếp Điều khoản:** [https://longkunz.github.io/giao-thong-vn-pages/terms.html](https://longkunz.github.io/giao-thong-vn-pages/terms.html)
-- **Liên hệ & Góp ý:** [https://longkunz.github.io/giao-thong-vn-pages/contact.html](https://longkunz.github.io/giao-thong-vn-pages/contact.html)
+## Trang công khai
 
-## 2. Thông số kỹ thuật
+- [Trang chủ / Điều khoản sử dụng](https://longkunz.github.io/giao-thong-vn-pages/)
+- [Điều khoản sử dụng](https://longkunz.github.io/giao-thong-vn-pages/terms.html)
+- [Chính sách quyền riêng tư](https://longkunz.github.io/giao-thong-vn-pages/privacy.html)
+- [Liên hệ, hỗ trợ và yêu cầu xóa tài khoản](https://longkunz.github.io/giao-thong-vn-pages/contact.html)
 
-- **Mã định danh nội dung hiện tại (`content-id`):** `giao-thong-vn-terms-v1-draft`
-- **Ngày dự thảo:** `2026-11-07`
-- **Giao thức:** HTTPS bắt buộc
-- **Khả năng tương thích:** Tối ưu hóa hiển thị di động (mobile-friendly), hỗ trợ Dark Mode tự động theo thiết bị, tương thích WebView trên iOS và Android.
+## Phiên bản hiện tại
 
-## 3. Quy trình cập nhật nội dung (Update & Publish Workflow)
+Phiên bản **3.0**, ngày cập nhật và hiệu lực **27/11/2026**. Thay thế phiên bản 2.0 đang công bố trước đó trong repository này.
 
-1. **Chỉnh sửa nội dung:**
-   - Bản gốc nằm trong repo ứng dụng (`docs/legal/*.md`, `docs/legal/pages/*.html`); publish nguyên văn `privacy.html`, `terms.html`, `index.html` sang repo này (`index.html` trùng khớp `terms.html`).
-   - Nếu thay đổi nội dung có tính chất quan trọng, cập nhật thuộc tính `data-content-id` (ví dụ: `giao-thong-vn-terms-v2`) và ngày hiệu lực `data-effective-date`.
-2. **Kiểm thử trước khi commit:**
-   - Mở file HTML trên trình duyệt hoặc công cụ mô phỏng thiết bị di động để kiểm tra bố cục và khả năng đọc.
-3. **Commit & Push:**
-   - Đẩy commit lên nhánh `main`. GitHub Pages sẽ tự động kích hoạt tiến trình triển khai trang tĩnh trong vòng 1-2 phút.
-4. **Xác nhận phát hành:**
-   - Kiểm tra HTTPS URL trên thiết bị thật hoặc kiểm tra mã phản hồi HTTP 200.
+| Tài liệu | Mã định danh nội dung |
+|---|---|
+| Điều khoản sử dụng | `giao-thong-vn-terms-v3-official` |
+| Chính sách quyền riêng tư | `giao-thong-vn-privacy-v3-official` |
+| Liên hệ và hỗ trợ | `giao-thong-vn-contact-v3-official` |
 
-## 4. Trạng thái phát hành
+`index.html` phải trùng hoàn toàn với `terms.html`. Các trang sử dụng HTTPS, giao diện thích ứng với thiết bị di động, chế độ sáng/tối và không phụ thuộc script hay tài nguyên bên ngoài.
 
-Bản hiện tại là **bản chính thức phiên bản 2.0**, hiệu lực từ ngày 15/11/2026, thay thế phiên bản 1.0 (hiệu lực 08/11/2026). Ứng dụng yêu cầu người dùng chấp thuận lại khi mã định danh nội dung thay đổi.
+## Quy trình cập nhật
+
+1. Chỉ công bố nội dung đã được duyệt. Đối chiếu chính sách với hành vi thực tế của ứng dụng và máy chủ.
+2. Khi thay đổi nội dung quan trọng, cập nhật mã định danh nội dung và ngày hiệu lực trong HTML, phần hiển thị và README.
+3. Đồng bộ `index.html` với `terms.html`; kiểm tra liên kết, email, mục lục và bố cục di động.
+4. Commit lên `main` để kích hoạt GitHub Pages; kiểm tra kết quả triển khai và nội dung công khai.
+
+## Đồng bộ với repository ứng dụng
+
+Repository ứng dụng có các bản tài liệu tại `docs/legal/*.md` và `docs/legal/pages/*.html`. Lần phát hành này cập nhật repository trang công khai; cần đối chiếu và đồng bộ riêng các bản trong repository ứng dụng trước lần xuất bản tự động tiếp theo để tránh ghi đè nội dung đã duyệt.
+
+Nếu ứng dụng dùng mã định danh tài liệu để yêu cầu chấp thuận lại, cấu hình và luồng chấp thuận trong ứng dụng cũng cần được đồng bộ với phiên bản công bố.

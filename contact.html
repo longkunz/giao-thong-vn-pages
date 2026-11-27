@@ -1,50 +1,64 @@
-<!doctype html>
-<html lang="vi">
+<!DOCTYPE html>
+<html lang="vi" data-content-id="giao-thong-vn-contact-v3-official" data-effective-date="2026-11-27">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
-  <meta name="description" content="Liên hệ hỗ trợ và gửi góp ý cho ứng dụng Giao Thông VN Live.">
-  <title>Liên hệ & Góp ý - Giao Thông VN Live</title>
-  <style>
-    :root { color-scheme: light dark; --bg:#f8fafc; --card:#fff; --text:#0f172a; --muted:#475569; --border:#e2e8f0; --accent:#1d4ed8; }
-    @media(prefers-color-scheme:dark) { :root { --bg:#000; --card:#111; --text:#f8fafc; --muted:#cbd5e1; --border:#333; --accent:#93c5fd; } }
-    * { box-sizing:border-box; }
-    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,sans-serif; }
-    main { max-width:680px; margin:auto; padding:32px 20px; }
-    .brand { color:var(--muted); font-weight:600; }
-    h1 { font-size:clamp(1.6rem,6vw,2rem); line-height:1.25; margin:12px 0; }
-    h2 { font-size:1.15rem; margin:0 0 12px; }
-    section { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:24px; margin:24px 0; }
-    a { color:var(--accent); overflow-wrap:anywhere; }
-    .email { display:inline-flex; align-items:center; min-height:48px; padding:10px 16px; border:1px solid var(--border); border-radius:10px; font-weight:600; }
-    li { margin:8px 0; }
-    ul { padding-left:22px; }
-    .note,footer { color:var(--muted); font-size:.9rem; }
-    a:focus-visible { outline:3px solid var(--accent); outline-offset:4px; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Liên hệ hỗ trợ, quyền riêng tư và yêu cầu xóa tài khoản Giao Thông VN Live.">
+<title>Liên hệ và hỗ trợ - Giao Thông VN Live</title>
+<link rel="canonical" href="https://longkunz.github.io/giao-thong-vn-pages/contact.html">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--surface:#f4f7fa;--text:#172033;--muted:#526074;--line:#dce3eb;--link:#075f93}
+@media(prefers-color-scheme:dark){:root{--bg:#0c1421;--surface:#162234;--text:#edf2f8;--muted:#b0bed0;--line:#334155;--link:#83d3fa}}
+*{box-sizing:border-box}html{scroll-padding-top:20px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.container{width:min(100%,820px);margin:0 auto;padding:24px 20px 48px}.skip-link{position:absolute;top:-100px;left:16px;background:var(--bg);padding:12px;z-index:1}.skip-link:focus{top:8px}
+nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0 0 28px;font-size:.92rem}nav a[aria-current=page]{font-weight:700;color:var(--text);text-decoration-thickness:2px}
+a{color:var(--link);overflow-wrap:anywhere;text-underline-offset:3px}a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--link);outline-offset:4px}
+header{border-bottom:1px solid var(--line);padding:0 0 22px;margin-bottom:24px}.brand{font-weight:650;color:var(--muted);margin:0 0 8px}h1{font-size:clamp(1.75rem,5vw,2.4rem);line-height:1.25;letter-spacing:-.025em;margin:0 0 14px}
+.meta{font-size:.88rem;color:var(--muted);margin:0}.toc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:28px}.toc summary{font-weight:650;cursor:pointer}.toc ul{margin:12px 0 0}
+h2{font-size:1.28rem;line-height:1.4;margin:36px 0 14px}h3{font-size:1.08rem;line-height:1.5;margin:26px 0 10px}p{margin:0 0 16px}ul{margin:0 0 18px;padding-left:24px}li{margin-bottom:6px}
+.table-wrap{overflow-x:auto;margin:18px 0 24px;border:1px solid var(--line);border-radius:10px}table{width:100%;border-collapse:collapse;font-size:.94rem}th,td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--line);min-width:140px}th{background:var(--surface)}tbody tr:last-child td{border-bottom:0}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:22px;color:var(--muted);font-size:.88rem}footer p{margin-bottom:8px}footer nav{margin:12px 0}
+@media(max-width:420px){.container{padding:20px 16px 36px}th,td{padding:10px;min-width:130px}}
+@media print{body{font-size:11pt}.container{width:100%;padding:0}nav,.skip-link,.toc{display:none}a{color:inherit}h2,h3{break-after:avoid}.table-wrap{overflow:visible}}
+</style>
 </head>
-<body>
-  <main>
-    <p class="brand">Giao Thông VN Live</p>
-    <h1>Liên hệ & Góp ý</h1>
-    <p>Bạn cần hỗ trợ khi sử dụng ứng dụng hoặc muốn đề xuất cải tiến? Hãy gửi thông tin qua email bên dưới.</p>
-    <section aria-labelledby="support-title">
-      <h2 id="support-title">Gửi yêu cầu hỗ trợ</h2>
-      <a class="email" href="mailto:support@vietmap.vn?subject=G%C3%B3p%20%C3%BD%20Giao%20Th%C3%B4ng%20VN%20Live">support@vietmap.vn</a>
-      <p class="note">Nút trên mở ứng dụng email của thiết bị. Bạn cũng có thể sao chép địa chỉ để gửi thư.</p>
-    </section>
-    <section aria-labelledby="details-title">
-      <h2 id="details-title">Thông tin giúp xử lý nhanh hơn</h2>
-      <ul>
-        <li>Phiên bản ứng dụng, dòng điện thoại và phiên bản iOS hoặc Android.</li>
-        <li>Mô tả vấn đề, các bước thực hiện và kết quả bạn mong muốn.</li>
-        <li>Nếu liên quan đến camera: tên camera, quận/huyện và thời điểm gặp lỗi.</li>
-        <li>Ảnh minh họa nếu cần; hãy che thông tin cá nhân trước khi gửi.</li>
-      </ul>
-      <p class="note">Không gửi mật khẩu, khóa API hoặc thông tin thanh toán qua email.</p>
-    </section>
-    <footer><a href="terms.html">Điều khoản sử dụng & Chính sách bảo mật</a></footer>
-  </main>
+<body data-content-id="giao-thong-vn-contact-v3-official">
+<a class="skip-link" href="#main-content">Đến nội dung chính</a>
+<div class="container">
+<nav aria-label="Tài liệu Giao Thông VN Live"><a href="privacy.html">Chính sách quyền riêng tư</a><a href="terms.html">Điều khoản sử dụng</a><a href="contact.html" aria-current="page">Liên hệ và hỗ trợ</a></nav>
+<header>
+<p class="brand">Giao Thông VN Live · PuniSoft</p>
+<h1>Liên hệ và hỗ trợ</h1>
+<p class="meta">Phiên bản 3.0 · Cập nhật và có hiệu lực từ <time datetime="2026-11-27">27/11/2026</time></p>
+</header>
+<details class="toc"><summary>Mục lục</summary><ul><li><a href="#section-1">Hỗ trợ ứng dụng</a></li><li><a href="#section-2">Yêu cầu xóa tài khoản và dữ liệu</a></li><li><a href="#section-3">Báo cáo vấn đề quyền riêng tư hoặc bảo mật</a></li></ul></details>
+<main id="main-content">
+<p>PuniSoft tiếp nhận yêu cầu hỗ trợ, góp ý và yêu cầu về dữ liệu cá nhân của người dùng Giao Thông VN Live tại:</p>
+<p><strong><a href="mailto:support@punisoft.com">support@punisoft.com</a></strong></p>
+<h2 id="section-1">Hỗ trợ ứng dụng</h2>
+<p>Để giúp chúng tôi kiểm tra nhanh hơn, bạn nên cung cấp:</p>
+<ul><li>Phiên bản ứng dụng, thiết bị và phiên bản hệ điều hành.</li><li>Mô tả vấn đề và các bước thực hiện.</li><li>Thời điểm xảy ra lỗi.</li><li>Tên hoặc khu vực camera nếu vấn đề liên quan đến camera.</li><li>Ảnh minh họa, nếu cần, sau khi che thông tin cá nhân.</li></ul>
+<p>Không gửi mật khẩu, mã OTP, khóa truy cập hoặc thông tin thẻ thanh toán.</p>
+<h2 id="section-2">Yêu cầu xóa tài khoản và dữ liệu</h2>
+<p>Bạn có thể xóa tài khoản tại <strong>Cài đặt</strong> trong ứng dụng. Để xóa riêng dữ liệu theo dõi, chọn <strong>Cài đặt → Quyền riêng tư → Rút đồng ý &amp; xóa dữ liệu theo dõi</strong>.</p>
+<p>Nếu không còn truy cập được ứng dụng, bạn có thể gửi yêu cầu qua email:</p>
+<p><strong>Tiêu đề:</strong> Yêu cầu xóa tài khoản — Giao Thông VN Live</p>
+<p>Trong thư, hãy nêu tài khoản liên quan và phạm vi yêu cầu xóa. Chúng tôi sẽ hướng dẫn xác minh phù hợp trước khi xử lý; không yêu cầu bạn cung cấp mật khẩu hoặc mã OTP.</p>
+<p>Việc xóa tài khoản đồng thời xóa dữ liệu theo dõi và thiết bị nhận thông báo gắn với tài khoản. Một số bản ghi giao dịch, an ninh hoặc hồ sơ cần thiết có thể tiếp tục được lưu theo Chính sách quyền riêng tư và pháp luật áp dụng.</p>
+<p><strong>Xóa tài khoản không tự động hủy thuê bao.</strong> Nếu có Gói Pro, hãy quản lý gia hạn tại App Store hoặc Google Play.</p>
+<h2 id="section-3">Báo cáo vấn đề quyền riêng tư hoặc bảo mật</h2>
+<p>Gửi email với tiêu đề <strong>Quyền riêng tư/Bảo mật — Giao Thông VN Live</strong>, mô tả vấn đề và thông tin cần thiết để kiểm tra.</p>
+<p>Vui lòng không gửi hoặc công khai dữ liệu của người khác. Nếu phát hiện lỗ hổng, không khai thác vượt quá mức cần thiết để mô tả vấn đề.</p>
+<p><strong>PuniSoft · Giao Thông VN Live</strong></p>
+<p><strong><a href="mailto:support@punisoft.com">support@punisoft.com</a></strong></p>
+</main>
+<footer>
+<p>© 2026 PuniSoft · Giao Thông VN Live</p>
+<p>Hỗ trợ: <a href="mailto:support@punisoft.com">support@punisoft.com</a></p>
+<nav aria-label="Tài liệu Giao Thông VN Live"><a href="privacy.html">Chính sách quyền riêng tư</a><a href="terms.html">Điều khoản sử dụng</a><a href="contact.html" aria-current="page">Liên hệ và hỗ trợ</a></nav>
+<p>Mã định danh nội dung: <strong id="content-id">giao-thong-vn-contact-v3-official</strong> · Ngày hiệu lực: 2026-11-27</p>
+</footer>
+</div>
 </body>
 </html>
